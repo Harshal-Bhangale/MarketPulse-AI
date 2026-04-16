@@ -1,0 +1,136 @@
+//package com.marketpulse.product_service.service;
+//
+//import static org.junit.jupiter.api.Assertions.assertEquals;
+//import static org.mockito.ArgumentMatchers.any;
+//import static org.mockito.Mockito.doNothing;
+//import static org.mockito.Mockito.times;
+//import static org.mockito.Mockito.verify;
+//import static org.mockito.Mockito.when;
+//
+//import java.util.List;
+//import java.util.Optional;
+//
+//import org.junit.jupiter.api.BeforeEach;
+//import org.junit.jupiter.api.Test;
+//import org.junit.jupiter.api.extension.ExtendWith;
+//import org.mockito.InjectMocks;
+//import org.mockito.Mock;
+//import org.mockito.MockitoAnnotations;
+//import org.mockito.junit.jupiter.MockitoExtension;
+//
+//import com.marketpulse.product_service.entity.Product;
+//import com.marketpulse.product_service.repository.ProductRepository;
+//import com.marketpulse.product_service.service.impl.ProductServiceImpl;
+//
+//@ExtendWith(MockitoExtension.class)
+//class ProductServiceImplTest {
+//
+//	@Mock
+//	private ProductRepository repo;
+//
+//	@InjectMocks
+//	private ProductServiceImpl service;
+//
+//	@BeforeEach
+//	void setup() {
+//		MockitoAnnotations.openMocks(this);
+//	}
+//
+//	// ✅ Test addProduct()
+//	@Test
+//	void testAddProduct() {
+//		Product p = new Product();
+//		p.setName("Phone");
+//
+//		when(repo.save(any(Product.class))).thenReturn(p);
+//
+//		Product saved = service.addProduct(p);
+//
+//		assertEquals("Phone", saved.getName());
+//	}
+//
+//	// ✅ Test getAllProducts()
+//	@Test
+//	void testGetAllProducts() {
+//		Product p1 = new Product();
+//		Product p2 = new Product();
+//
+//		when(repo.findAll()).thenReturn(List.of(p1, p2));
+//
+//		List<Product> list = service.getAllProducts();
+//
+//		assertEquals(2, list.size());
+//	}
+//
+//	// ✅ Test getProductById()
+//	@Test
+//	void testGetProductById() {
+//		Product p = new Product();
+//		p.setId(10L);
+//		p.setName("Laptop");
+//
+//		when(repo.findById(10L)).thenReturn(Optional.of(p));
+//
+//		Product found = service.getProductById(10L);
+//
+//		assertEquals(10L, found.getId());
+//		assertEquals("Laptop", found.getName());
+//	}
+//
+//	// ✅ Test updateProduct()
+//	@Test
+//	void testUpdateProduct() {
+//		Product existing = new Product();
+//		existing.setId(5L);
+//		existing.setName("Old");
+//
+//		Product updated = new Product();
+//		updated.setName("New");
+//
+//		when(repo.findById(5L)).thenReturn(Optional.of(existing));
+//		when(repo.save(any(Product.class))).thenReturn(existing);
+//
+//		Product result = service.updateProduct(5L, updated);
+//
+//		assertEquals("New", result.getName());
+//	}
+//
+//	// ✅ Test deleteProduct()
+//	@Test
+//	void testDeleteProduct() {
+//		doNothing().when(repo).deleteById(100L);
+//
+//		service.deleteProduct(100L);
+//
+//		verify(repo, times(1)).deleteById(100L);
+//	}
+//
+//	// ✅ Test searchProducts()
+//	@Test
+//	void testSearchProducts() {
+//		Product p = new Product();
+//		p.setName("TV");
+//
+//		when(repo.findByNameContainingIgnoreCase("tv")).thenReturn(List.of(p));
+//
+//		List<Product> list = service.searchProducts("tv");
+//
+//		assertEquals(1, list.size());
+//		assertEquals("TV", list.get(0).getName());
+//	}
+//
+//	// ✅ Test bulkAdd()
+//	@Test
+//	void testBulkAdd() {
+//		Product p1 = new Product();
+//		Product p2 = new Product();
+//
+//		List<Product> products = List.of(p1, p2);
+//
+//		when(repo.saveAll(products)).thenReturn(products);
+//
+//		List<Product> saved = service.bulkAdd(products);
+//
+//		assertEquals(2, saved.size());
+//	}
+//}

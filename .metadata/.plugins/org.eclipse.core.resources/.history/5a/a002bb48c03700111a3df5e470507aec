@@ -1,0 +1,15 @@
+package com.marketpulse.auth_service.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.marketpulse.auth_service.entity.UserAuth;
+
+import java.util.Optional;
+
+//{
+// JpaRepository --> It provides an interface and expose APIs to insert, get, modify, delete. etc
+//}
+public interface AuthRepository extends JpaRepository<UserAuth, String> {
+    Optional<UserAuth> findByUsername(String username);
+    boolean existsByRole(String role);
+}

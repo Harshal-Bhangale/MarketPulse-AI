@@ -1,0 +1,1776 @@
+2026-04-09 10:49:53 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-09 10:49:53 INFO  c.m.u.UserServiceApplication - Starting UserServiceApplication using Java 21.0.10 with PID 15068 (C:\Harshal_CG\Backend\MarketPulse-AI\user-service\target\classes started by hatulbha in C:\Harshal_CG\Backend\MarketPulse-AI\user-service)
+2026-04-09 10:49:53 INFO  c.m.u.UserServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-09 10:49:55 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-09 10:49:55 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 156 ms. Found 1 JPA repository interface.
+2026-04-09 10:49:55 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=c73fd003-8f7a-344e-b1c4-bf7a3f1d13fa
+2026-04-09 10:49:55 WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-04-09 10:49:55 WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-04-09 10:49:56 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-04-09 10:49:56 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-04-09 10:49:56 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-09 10:49:56 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-09 10:49:56 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-09 10:49:56 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2366 ms
+2026-04-09 10:49:56 DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-04-09 10:49:56 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-09 10:49:56 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-09 10:49:56 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-09 10:49:57 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-09 10:49:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-09 10:49:57 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@46290193
+2026-04-09 10:49:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-09 10:49:58 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-09 10:49:58 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-09 10:49:58 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-09 10:49:58 INFO  o.s.c.o.FeignClientFactoryBean - For 'AUTH-SERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-04-09 10:49:59 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 11 mappings in 'requestMappingHandlerMapping'
+2026-04-09 10:49:59 DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2026-04-09 10:49:59 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-09 10:49:59 DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-09 10:49:59 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2026-04-09 10:49:59 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-04-09 10:49:59 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-09 10:50:00 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-04-09 10:50:00 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-04-09 10:50:00 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1775712000519 with initial instances count: 1
+2026-04-09 10:50:00 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application USER-SERVICE with eureka with status UP
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1775712000530, current=UP, previous=STARTING]
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/10.77.240.72:USER-SERVICE:8082: registering service...
+2026-04-09 10:50:00 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - HTTP POST http://localhost:8761/eureka/apps/USER-SERVICE
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - Writing [InstanceInfo [instanceId = 10.77.240.72:USER-SERVICE:8082, appName = USER-SERVICE, hostName = 10.77.240.72, status = UP, ipAddr = 10.77.240.72, port = 8082, securePort = 443, dataCenterInfo = com.netflix.appinfo.MyDataCenterInfo@d012e18] as "application/json"
+2026-04-09 10:50:00 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path ''
+2026-04-09 10:50:00 INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8082
+2026-04-09 10:50:00 DEBUG o.s.web.client.RestTemplate - Response 204 NO_CONTENT
+2026-04-09 10:50:00 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/10.77.240.72:USER-SERVICE:8082 - registration status: 204
+2026-04-09 10:50:00 INFO  c.m.u.UserServiceApplication - Started UserServiceApplication in 7.287 seconds (process running for 8.361)
+2026-04-09 10:50:00 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-09 10:50:00 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-09 10:50:00 DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-04-09 10:50:00 DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-04-09 10:50:00 DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2026-04-09 10:50:00 DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@2f803d8
+2026-04-09 10:50:00 DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@67e255cf
+2026-04-09 10:50:00 DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-04-09 10:50:00 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 6 ms
+2026-04-09 10:50:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:50:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:50:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:50:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:50:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:50:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:50:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:51:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:51:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:51:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:51:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:51:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:51:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:51:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:51:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:51:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:51:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:51:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:51:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:51:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:51:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:52:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:52:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:52:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:52:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:52:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:52:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:52:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:52:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:52:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:52:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:52:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:52:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:52:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:52:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:53:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:53:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:53:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:53:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:53:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:53:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:53:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:53:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:53:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:53:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:53:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:53:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:53:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:53:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:54:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:54:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:54:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:54:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:54:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:54:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:54:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:54:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:54:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:54:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:54:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:54:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:54:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:54:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:55:00 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 10:55:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:55:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:55:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:55:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:55:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:55:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:55:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:55:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:55:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:55:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:55:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:55:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:55:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:55:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:56:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:56:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:56:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:56:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:56:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:56:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:56:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:56:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:56:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:56:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:56:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:56:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:56:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:56:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:57:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:57:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:57:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:57:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:57:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:57:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:57:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:57:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:57:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:57:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:57:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:57:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:57:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:57:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:58:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:58:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:58:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:58:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:58:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:58:00 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:58:00 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:58:30 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:58:30 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:58:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:58:30 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:58:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:58:30 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:58:30 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:59:00 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:59:00 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:59:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:59:00 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:59:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:59:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:59:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 10:59:31 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 10:59:31 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 10:59:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:59:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 10:59:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:59:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 10:59:31 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:00:00 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:00:01 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:00:01 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:00:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:00:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:00:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:00:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:00:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:00:31 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:00:31 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:00:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:00:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:00:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:00:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:00:31 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:01:01 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:01:01 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:01:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:01:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:01:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:01:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:01:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:01:31 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:01:31 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:01:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:01:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:01:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:01:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:01:31 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:02:01 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:02:01 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:02:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:02:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:02:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:02:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:02:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:02:31 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:02:31 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:02:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:02:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:02:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:02:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:02:31 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:03:01 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:03:01 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:03:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:03:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:03:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:03:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:03:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:03:31 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:03:31 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:03:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:03:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:03:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:03:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:03:31 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:04:01 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:04:01 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:04:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:04:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:04:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:04:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:04:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:04:31 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:04:31 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:04:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:04:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:04:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:04:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:04:31 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:05:00 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:05:01 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:05:01 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:05:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:05:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:05:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:05:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:05:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:05:31 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:05:31 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:05:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:05:31 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:05:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:05:31 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:05:31 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:06:01 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:06:01 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:06:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:06:01 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:06:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:06:01 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:06:01 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:07:58 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m978ms739µs900ns).
+2026-04-09 11:08:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:08:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:08:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:08:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:08:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:08:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:08:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:08:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:08:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:08:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:08:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:08:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:08:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:08:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:09:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:09:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:09:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:09:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:09:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:09:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:09:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:09:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:09:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:09:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:09:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:09:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:09:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:09:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:10:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:10:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:10:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:10:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:10:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:10:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:10:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:10:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:10:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:10:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:10:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:10:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:10:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:10:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:11:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:11:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:11:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:11:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:11:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:11:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:11:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:11:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:11:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:11:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:11:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:11:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:11:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:11:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:11:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:12:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:12:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:12:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:12:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:12:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:12:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:12:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:12:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:12:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:12:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:12:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:12:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:12:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:12:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:13:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:13:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:13:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:13:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:13:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:13:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:13:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:13:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:13:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:13:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:13:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:13:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:13:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:13:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:14:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:14:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:14:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:14:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:14:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:14:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:14:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:14:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:14:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:14:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:14:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:14:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:14:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:14:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:15:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:15:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:15:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:15:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:15:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:15:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:15:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:15:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:15:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:15:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:15:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:15:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:15:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:15:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:16:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:16:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:16:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:16:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:16:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:16:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:16:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:16:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:16:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:16:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:16:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:16:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:16:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:16:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:16:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:17:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:17:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:17:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:17:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:17:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:17:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:17:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:17:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:17:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:17:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:17:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:17:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:17:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:17:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:18:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:18:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:18:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:18:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:18:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:18:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:18:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:18:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:18:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:18:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:18:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:18:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:18:32 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:18:32 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:19:02 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:19:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:19:02 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:19:02 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:19:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:19:02 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:19:02 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:19:32 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:19:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:19:32 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:19:32 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:19:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:19:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:19:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:20:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:20:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:20:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:20:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:20:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:20:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:20:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:20:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:20:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:20:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:20:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:20:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:20:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:20:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:21:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:21:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:21:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:21:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:21:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:21:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:21:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:21:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:21:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:21:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:21:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:21:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:21:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:21:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:21:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:22:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:22:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:22:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:22:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:22:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:22:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:22:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:22:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:22:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:22:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:22:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:22:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:22:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:22:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:23:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:23:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:23:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:23:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:23:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:23:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:23:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:23:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:23:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:23:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:23:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:23:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:23:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:23:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:24:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:24:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:24:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:24:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:24:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:24:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:24:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:24:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:24:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:24:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:24:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:24:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:24:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:24:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:25:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:25:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:25:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:25:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:25:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:25:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:25:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:25:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:25:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:25:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:25:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:25:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:25:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:25:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:26:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:26:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:26:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:26:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:26:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:26:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:26:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:26:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:26:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:26:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:26:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:26:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:26:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:26:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:26:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:27:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:27:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:27:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:27:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:27:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:27:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:27:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:27:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:27:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:27:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:27:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:27:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:27:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:27:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:28:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:28:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:28:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:28:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:28:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:28:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:28:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:28:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:28:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:28:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:28:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:28:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:28:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:28:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:29:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:29:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:29:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:29:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:29:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:29:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:29:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:29:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:29:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:29:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:29:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:29:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:29:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:29:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:30:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:30:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:30:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:30:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:30:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:30:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:30:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:30:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:30:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:30:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:30:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:30:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:30:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:30:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:31:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:31:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:31:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:31:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:31:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:31:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:31:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:31:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:31:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:31:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:31:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:31:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:31:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:31:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:31:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:32:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:32:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:32:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:32:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:32:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:32:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:32:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:32:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:32:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:32:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:32:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:32:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:32:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:32:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:33:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:33:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:33:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:33:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:33:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:33:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:33:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:33:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:33:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:33:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:33:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:33:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:33:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:33:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:34:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:34:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:34:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:34:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:34:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:34:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:34:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:34:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:34:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:34:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:34:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:34:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:34:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:34:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:35:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:35:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:35:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:35:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:35:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:35:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:35:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:35:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:35:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:35:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:35:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:35:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:35:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:35:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:36:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:36:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:36:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:36:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:36:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:36:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:36:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:36:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:36:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:36:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:36:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:36:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:36:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:36:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:36:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:37:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:37:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:37:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:37:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:37:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:37:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:37:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:37:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:37:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:37:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:37:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:37:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:37:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:37:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:38:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:38:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:38:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:38:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:38:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:38:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:38:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:38:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:38:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:38:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:38:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:38:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:38:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:38:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:39:03 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:39:03 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:39:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:39:03 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:39:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:39:03 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:39:03 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:39:33 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:39:33 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:39:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:39:33 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:39:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:39:33 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:39:33 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:40:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:40:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:40:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:40:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:40:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:40:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:40:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:40:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:40:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:40:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:40:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:40:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:40:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:40:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:41:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:41:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:41:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:41:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:41:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:41:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:41:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:41:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:41:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:41:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:41:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:41:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:41:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:41:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:41:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:42:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:42:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:42:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:42:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:42:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:42:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:42:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:42:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:42:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:42:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:42:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:42:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:42:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:42:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:43:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:43:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:43:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:43:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:43:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:43:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:43:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:43:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:43:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:43:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:43:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:43:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:43:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:43:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:44:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:44:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:44:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:44:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:44:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:44:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:44:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:44:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:44:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:44:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:44:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:44:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:44:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:44:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:45:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:45:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:45:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:45:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:45:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:45:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:45:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:45:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:45:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:45:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:45:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:45:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:45:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:45:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:46:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:46:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:46:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:46:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:46:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:46:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:46:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:46:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:46:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:46:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:46:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:46:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:46:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:46:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:46:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:47:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:47:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:47:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:47:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:47:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:47:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:47:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:47:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:47:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:47:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:47:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:47:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:47:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:47:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:48:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:48:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:48:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:48:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:48:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:48:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:48:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:48:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:48:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:48:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:48:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:48:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:48:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:48:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:49:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:49:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:49:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:49:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:49:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:49:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:49:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:49:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:49:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:49:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:49:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:49:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:49:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:49:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:50:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:50:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:50:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:50:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:50:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:50:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:50:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:50:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:50:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:50:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:50:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:50:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:50:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:50:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:51:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:51:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:51:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:51:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:51:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:51:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:51:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:51:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:51:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:51:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:51:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:51:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:51:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:51:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:51:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:52:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:52:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:52:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:52:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:52:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:52:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:52:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:52:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:52:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:52:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:52:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:52:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:52:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:52:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:53:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:53:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:53:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:53:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:53:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:53:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:53:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:53:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:53:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:53:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:53:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:53:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:53:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:53:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:54:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:54:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:54:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:54:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:54:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:54:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:54:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:54:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:54:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:54:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:54:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:54:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:54:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:54:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:55:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:55:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:55:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:55:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:55:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:55:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:55:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:55:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:55:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:55:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:55:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:55:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:55:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:55:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:56:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:56:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:56:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:56:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:56:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:56:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:56:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:56:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 11:56:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:56:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:56:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:56:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:56:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:56:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:56:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:57:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:57:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:57:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:57:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:57:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:57:04 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:57:04 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:57:34 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:57:34 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:57:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:57:34 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:57:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:57:34 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:57:34 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:58:04 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:58:04 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:58:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:58:04 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:58:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:58:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:58:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:58:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:58:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:58:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:58:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:58:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:58:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:58:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:59:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:59:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:59:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:59:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:59:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:59:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:59:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 11:59:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 11:59:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 11:59:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:59:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 11:59:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:59:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 11:59:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:00:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:00:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:00:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:00:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:00:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:00:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:00:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:00:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:00:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:00:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:00:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:00:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:00:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:00:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:01:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:01:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:01:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:01:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:01:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:01:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:01:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:01:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 12:01:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:01:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:01:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:01:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:01:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:01:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:01:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:02:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:02:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:02:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:02:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:02:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:02:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:02:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:02:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:02:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:02:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:02:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:02:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:02:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:02:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:03:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:03:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:03:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:03:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:03:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:03:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:03:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:03:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:03:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:03:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:03:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:03:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:03:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:03:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:04:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:04:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:04:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:04:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:04:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:04:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:04:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:04:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:04:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:04:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:04:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:04:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:04:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:04:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:05:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:05:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:05:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:05:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:05:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:05:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:05:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:05:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:05:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:05:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:05:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:05:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:05:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:05:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:06:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:06:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:06:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:06:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:06:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:06:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:06:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:06:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 12:06:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:06:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:06:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:06:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:06:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:06:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:06:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:07:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:07:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:07:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:07:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:07:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:07:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:07:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:07:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:07:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:07:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:07:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:07:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:07:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:07:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:08:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:08:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:08:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:08:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:08:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:08:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:08:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:08:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:08:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:08:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:08:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:08:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:08:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:08:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:09:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:09:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:09:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:09:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:09:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:09:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:09:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:09:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:09:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:09:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:09:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:09:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:09:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:09:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:10:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:10:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:10:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:10:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:10:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:10:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:10:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:10:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:10:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:10:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:10:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:10:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:10:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:10:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:11:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:11:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:11:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:11:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:11:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:11:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:11:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:11:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 12:11:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:11:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:11:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:11:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:11:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:11:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:11:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:12:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:12:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:12:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:12:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:12:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:12:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:12:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:12:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:12:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:12:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:12:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:12:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:12:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:12:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:13:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:13:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:13:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:13:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:13:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:13:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:13:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:13:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:13:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:13:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:13:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:13:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:13:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:13:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:14:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:14:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:14:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:14:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:14:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:14:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:14:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:14:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:14:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:14:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:14:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:14:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:14:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:14:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:15:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:15:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:15:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:15:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:15:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:15:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:15:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:15:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:15:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:15:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:15:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:15:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:15:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:15:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:16:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:16:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:16:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:16:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:16:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:16:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:16:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:16:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 12:16:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:16:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:16:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:16:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:16:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:16:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:16:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:17:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:17:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:17:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:17:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:17:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:17:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:17:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:17:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:17:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:17:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:17:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:17:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:17:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:17:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:18:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:18:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:18:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:18:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:18:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:18:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:18:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:18:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:18:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:18:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:18:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:18:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:18:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:18:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:19:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:19:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:19:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:19:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:19:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:19:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:19:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:19:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:19:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:19:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:19:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:19:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:19:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:19:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:20:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:20:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:20:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:20:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:20:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:20:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:20:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:20:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:20:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:20:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:20:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:20:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:20:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:20:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:21:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:21:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:21:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:21:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:21:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:21:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:21:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:21:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 12:21:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:21:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:21:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:21:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:21:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:21:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:21:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:22:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:22:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:22:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:22:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:22:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:22:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:22:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:22:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:22:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:22:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:22:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:22:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:22:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:22:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:23:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:23:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:23:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:23:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:23:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:23:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:23:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:23:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:23:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:23:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:23:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:23:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:23:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:23:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:24:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:24:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:24:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:24:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:24:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:24:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:24:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:24:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:24:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:24:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:24:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:24:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:24:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:24:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:25:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:25:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:25:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:25:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:25:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:25:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:25:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:25:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:25:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:25:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:25:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:25:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:25:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:25:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:26:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:26:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:26:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:26:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:26:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:26:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:26:05 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:26:31 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-04-09 12:26:35 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:26:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:26:35 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:26:35 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:26:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:26:35 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:26:35 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:27:05 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:27:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:27:05 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:27:05 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:27:05 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:27:06 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:27:06 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:27:36 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:27:36 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:27:36 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:27:36 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:27:36 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:27:36 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:27:36 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:28:06 DEBUG o.s.web.client.RestTemplate - HTTP GET http://localhost:8761/eureka/apps/delta
+2026-04-09 12:28:06 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:28:06 DEBUG o.s.web.client.RestTemplate - HTTP PUT http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082?status=UP&lastDirtyTimestamp=1775712000530
+2026-04-09 12:28:06 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:28:06 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:28:06 DEBUG o.s.web.client.RestTemplate - Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2026-04-09 12:28:06 DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2026-04-09 12:28:20 INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-04-09 12:28:21 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application USER-SERVICE with eureka with status DOWN
+2026-04-09 12:28:21 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1775717901017, current=DOWN, previous=UP]
+2026-04-09 12:28:21 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/10.77.240.72:USER-SERVICE:8082: registering service...
+2026-04-09 12:28:21 DEBUG o.s.web.client.RestTemplate - HTTP POST http://localhost:8761/eureka/apps/USER-SERVICE
+2026-04-09 12:28:21 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:28:21 DEBUG o.s.web.client.RestTemplate - Writing [InstanceInfo [instanceId = 10.77.240.72:USER-SERVICE:8082, appName = USER-SERVICE, hostName = 10.77.240.72, status = DOWN, ipAddr = 10.77.240.72, port = 8082, securePort = 443, dataCenterInfo = com.netflix.appinfo.MyDataCenterInfo@d012e18] as "application/json"
+2026-04-09 12:28:21 INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8082"]
+2026-04-09 12:28:21 INFO  c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/} exception=I/O error on POST request for "http://localhost:8761/eureka/apps/USER-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/USER-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:915)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:895)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:672)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:820)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:121)
+	at com.netflix.discovery.InstanceInfoReplicator$1.run(InstanceInfoReplicator.java:101)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.lambda$connectSocket$0(PlainConnectionSocketFactory.java:91)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.apache.hc.client5.http.socket.PlainConnectionSocketFactory.connectSocket(PlainConnectionSocketFactory.java:90)
+	at org.apache.hc.client5.http.socket.ConnectionSocketFactory.connectSocket(ConnectionSocketFactory.java:123)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:184)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:447)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:162)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:172)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:142)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:96)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:152)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:115)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:170)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:95)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:70)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:112)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$0(RestTemplateTransportClientFactory.java:143)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:889)
+	... 21 more
+
+2026-04-09 12:28:21 WARN  c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/USER-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-04-09 12:28:21 DEBUG o.s.web.client.RestTemplate - HTTP POST http://localhost:8761/eureka/apps/USER-SERVICE
+2026-04-09 12:28:21 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:28:21 DEBUG o.s.web.client.RestTemplate - Writing [InstanceInfo [instanceId = 10.77.240.72:USER-SERVICE:8082, appName = USER-SERVICE, hostName = 10.77.240.72, status = DOWN, ipAddr = 10.77.240.72, port = 8082, securePort = 443, dataCenterInfo = com.netflix.appinfo.MyDataCenterInfo@d012e18] as "application/json"
+2026-04-09 12:28:21 INFO  c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=Connection pool shut down stacktrace=java.lang.IllegalStateException: Connection pool shut down
+	at org.apache.hc.core5.util.Asserts.check(Asserts.java:38)
+	at org.apache.hc.core5.pool.StrictConnPool.lease(StrictConnPool.java:176)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.lease(PoolingHttpClientConnectionManager.java:298)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.acquireEndpoint(InternalExecRuntime.java:103)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:125)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:96)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:152)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:115)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:170)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:95)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:70)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:112)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$0(RestTemplateTransportClientFactory.java:143)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:889)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:672)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:820)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:121)
+	at com.netflix.discovery.InstanceInfoReplicator$1.run(InstanceInfoReplicator.java:101)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026-04-09 12:28:21 WARN  c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: Connection pool shut down
+2026-04-09 12:28:21 WARN  c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/10.77.240.72:USER-SERVICE:8082 - registration failed Cannot execute request on any known server
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:820)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:121)
+	at com.netflix.discovery.InstanceInfoReplicator$1.run(InstanceInfoReplicator.java:101)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-04-09 12:28:21 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-09 12:28:21 WARN  c.n.discovery.InstanceInfoReplicator - There was a problem with the instance info replicator
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:820)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:121)
+	at com.netflix.discovery.InstanceInfoReplicator$1.run(InstanceInfoReplicator.java:101)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-04-09 12:28:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-09 12:28:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-09 12:28:21 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-04-09 12:28:24 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-04-09 12:28:24 DEBUG o.s.web.client.RestTemplate - HTTP DELETE http://localhost:8761/eureka/apps/USER-SERVICE/10.77.240.72:USER-SERVICE:8082
+2026-04-09 12:28:24 DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/*+json]
+2026-04-09 12:28:24 INFO  c.n.d.s.t.d.RedirectingEurekaHttpClient - Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=Connection pool shut down stacktrace=java.lang.IllegalStateException: Connection pool shut down
+	at org.apache.hc.core5.util.Asserts.check(Asserts.java:38)
+	at org.apache.hc.core5.pool.StrictConnPool.lease(StrictConnPool.java:176)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.lease(PoolingHttpClientConnectionManager.java:298)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.acquireEndpoint(InternalExecRuntime.java:103)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:125)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:96)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:152)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:115)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:170)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:95)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:70)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:112)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$0(RestTemplateTransportClientFactory.java:143)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:66)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:889)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:672)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.cancel(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:916)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:892)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:587)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:559)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1202)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:520)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1195)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1186)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1147)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1093)
+	at org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin.shutdown(SpringApplicationAdminMXBeanRegistrar.java:160)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at sun.reflect.misc.Trampoline.invoke(MethodUtil.java:64)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/sun.reflect.misc.MethodUtil.invoke(MethodUtil.java:97)
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:193)
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:175)
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:115)
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:52)
+	at java.management/com.sun.jmx.mbeanserver.MBeanIntrospector.invokeM(MBeanIntrospector.java:236)
+	at java.management/com.sun.jmx.mbeanserver.PerInterface.invoke(PerInterface.java:138)
+	at java.management/com.sun.jmx.mbeanserver.MBeanSupport.invoke(MBeanSupport.java:252)
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:803)
+	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doOperation(RMIConnectionImpl.java:1472)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl$PrivilegedOperation.run(RMIConnectionImpl.java:1310)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doPrivilegedOperation(RMIConnectionImpl.java:1405)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.invoke(RMIConnectionImpl.java:829)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026-04-09 12:28:24 WARN  c.n.d.s.t.d.RetryableEurekaHttpClient - Request execution failed with message: Connection pool shut down
+2026-04-09 12:28:24 ERROR c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/10.77.240.72:USER-SERVICE:8082 - de-registration failedCannot execute request on any known server
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:77)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:916)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:892)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:587)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:559)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1202)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:520)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1195)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1186)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1147)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1093)
+	at org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin.shutdown(SpringApplicationAdminMXBeanRegistrar.java:160)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at sun.reflect.misc.Trampoline.invoke(MethodUtil.java:64)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/sun.reflect.misc.MethodUtil.invoke(MethodUtil.java:97)
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:193)
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:175)
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:115)
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:52)
+	at java.management/com.sun.jmx.mbeanserver.MBeanIntrospector.invokeM(MBeanIntrospector.java:236)
+	at java.management/com.sun.jmx.mbeanserver.PerInterface.invoke(PerInterface.java:138)
+	at java.management/com.sun.jmx.mbeanserver.MBeanSupport.invoke(MBeanSupport.java:252)
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:803)
+	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doOperation(RMIConnectionImpl.java:1472)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl$PrivilegedOperation.run(RMIConnectionImpl.java:1310)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doPrivilegedOperation(RMIConnectionImpl.java:1405)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.invoke(RMIConnectionImpl.java:829)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-04-09 12:28:24 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient

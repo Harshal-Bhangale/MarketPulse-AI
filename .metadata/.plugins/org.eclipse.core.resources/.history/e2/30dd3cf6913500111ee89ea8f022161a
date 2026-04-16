@@ -1,0 +1,10 @@
+spring.application.name=service-registery
+# 🔹 Server Port
+server.port=8761
+
+# 🔹 Disable self-registration
+eureka.client.register-with-eureka=true
+eureka.client.fetch-registry=true
+
+# 🔹 Optional: UI config
+#eureka.server.enable-self-preservation=false

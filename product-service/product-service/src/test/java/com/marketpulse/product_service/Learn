@@ -1,0 +1,40 @@
+Testing means checking whether the code is working correctly or not.
+
+Types of Testing -
+1. Manual Testing - You run the program and check output manually.
+2. Automated Testing - You write test code that automatically checks your logic.
+
+Popular Testing Framework -
+1. JUnit
+    @Test --> marks test method
+    assertEquals() --> checks expected vs actual
+
+2. TestNG
+    More advanced that JUnit.
+        Support grouping
+        Parallel execution
+        Better reporting
+
+3. Mockito
+    Used for mocking dependencies
+
+Types of Automated Testing
+1. Unit Testing
+    Test small units(methods/classes)
+
+2. Integration Testing
+    Test interaction between components
+    Example : controller + service + repository
+
+3. System Testing
+    Test complete application.
+
+
+
+JUnit -> Used to write and run test cases
+Mockito -> used to create fake objects (mocks)
+
+Problem :
+    When testing service, you don't want real DB
+Solution :
+    Use Mockito to fake repository

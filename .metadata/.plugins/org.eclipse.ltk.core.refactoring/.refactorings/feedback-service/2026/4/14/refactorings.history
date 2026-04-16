@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.marketpulse.feedback_service.dto.FeedbackResponseDTO.java&apos; to &apos;FeedbackSummaryDTO.java&apos;&#x0D;&#x0A;- Original project: &apos;feedback-service&apos;&#x0D;&#x0A;- Original element: &apos;com.marketpulse.feedback_service.dto.FeedbackResponseDTO.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.marketpulse.feedback_service.dto.FeedbackSummaryDTO.java&apos;" description="Rename compilation unit &apos;FeedbackResponseDTO.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.marketpulse.feedback_service.dto{FeedbackResponseDTO.java" name="FeedbackSummaryDTO.java" references="false" stamp="1775227935582" version="1.0"/>
+</session>

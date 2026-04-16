@@ -1,0 +1,34 @@
+
+Flow ->
+1. Client sends data -> Request DTO
+2. Request DTO -> Converted into Entity(Using Mapper)
+3. Entity -> processed in service
+4. DAO(Repository) -> performs DB Operations
+5. Entity --> Converted back to Response DTO (Using Mapper)
+6. Response send to client
+
+Request JSON
+    |
+Request DTO
+    | (Mapper)
+Entity
+    |
+Service Logic
+    |
+  DAO  (Repository --> DB)
+    |
+  Entity
+    | (Mapper)
+Response DTO
+    |
+Response JSON
+
+1. Clean Architecture
+2. Separation of Concerns
+3. Secuirty
+4. Controlled Data Exposure
+5. Flexibility
+
+DTO --> Data Transfer
+DAO --> Database access
+Mapper --> Conversion bridge
