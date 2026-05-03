@@ -36,29 +36,9 @@ The platform is built with Spring Boot microservices, API Gateway, Eureka Servic
 
 ## System Architecture
 
-```mermaid
-flowchart LR
-    C[Client / Frontend] --> G[API Gateway :8080]
-    G --> A[Auth Service :8081]
-    G --> U[User Service :8082]
-    G --> P[Product Service :8083]
-    G --> F[Feedback Service :8084]
-    G --> AN[Analysis Service :8085]
-    G --> I[Insight Service :8086]
-
-    U --> A
-    F --> P
-    AN --> F
-    I --> AN
-
-    A --> E[Eureka Service Registry :8761]
-    U --> E
-    P --> E
-    F --> E
-    AN --> E
-    I --> E
-    G --> E
-```
+<p align="center">
+  <img src="assest/diagram/Architecture Diagram.png" alt="MarketPulse-AI Microservices Architecture Diagram" width="900"/>
+</p>
 
 ## Repository Structure
 
